@@ -1,1 +1,1 @@
-# world-cup-guide-privacy
+# football-2026-guide-privacy
